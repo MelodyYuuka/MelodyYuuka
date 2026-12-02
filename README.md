@@ -36,24 +36,23 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    50 hrs 9 mins       ██████████████████░░░░░░░   71.33 % 
-Python                   16 hrs 2 mins       ██████░░░░░░░░░░░░░░░░░░░   22.81 % 
-Markdown                 2 hrs 7 mins        █░░░░░░░░░░░░░░░░░░░░░░░░    3.03 % 
-Bash                     1 hr 4 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░    1.52 % 
-JSON                     27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░    0.65 % 
+Other                    35 hrs 14 mins      ██████████████░░░░░░░░░░░   57.97 % 
+Python                   20 hrs 40 mins      █████████░░░░░░░░░░░░░░░░   34.01 % 
+Markdown                 2 hrs 22 mins       █░░░░░░░░░░░░░░░░░░░░░░░░    3.89 % 
+Bash                     1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░    2.11 % 
+JSON                     42 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░    1.16 % 
 
 🔥 Editors: 
-VS Code                  68 hrs 47 mins      ████████████████████████░   97.83 % 
-Codex Vscode             1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░    2.13 % 
-IntelliJ IDEA            1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░    0.05 % 
+VS Code                  47 hrs 33 mins      ████████████████████░░░░░   78.21 % 
+Codex Vscode             13 hrs 14 mins      █████░░░░░░░░░░░░░░░░░░░░   21.79 % 
 
 💻 Operating System: 
-Windows                  69 hrs 25 mins      █████████████████████████   98.73 % 
-Linux                    53 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░    1.27 % 
+Windows                  59 hrs 45 mins      █████████████████████████   98.31 % 
+Linux                    1 hr 1 min          ░░░░░░░░░░░░░░░░░░░░░░░░░    1.69 % 
 ```
 
 
- Last Updated on 01/12/2026 23:28:43 UTC+8
+ Last Updated on 03/12/2026 05:04:55 UTC+8
 <!--END_SECTION:waka-->
 
 ## 🥰 **Using Language**
