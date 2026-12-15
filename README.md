@@ -36,23 +36,23 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   21 hrs 50 mins      ██████████████░░░░░░░░░░░   56.29 % 
-Markdown                 9 hrs 22 mins       ██████░░░░░░░░░░░░░░░░░░░   24.14 % 
-Other                    3 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░    8.31 % 
-TOML                     55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░    2.40 % 
-HTML                     50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░    2.16 % 
+Python                   18 hrs 35 mins      █████████████░░░░░░░░░░░░   52.82 % 
+Markdown                 9 hrs 15 mins       ███████░░░░░░░░░░░░░░░░░░   26.32 % 
+Other                    3 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░    8.94 % 
+TOML                     55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░    2.64 % 
+Rust                     40 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░    1.90 % 
 
 🔥 Editors: 
-Codex Vscode             29 hrs 25 mins      ███████████████████░░░░░░   75.79 % 
-VS Code                  9 hrs 23 mins       ██████░░░░░░░░░░░░░░░░░░░   24.21 % 
+Codex Vscode             25 hrs 28 mins      ██████████████████░░░░░░░   72.36 % 
+VS Code                  9 hrs 43 mins       ███████░░░░░░░░░░░░░░░░░░   27.64 % 
 
 💻 Operating System: 
-Windows                  36 hrs 54 mins      ████████████████████████░   95.06 % 
-Linux                    1 hr 55 mins        █░░░░░░░░░░░░░░░░░░░░░░░░    4.94 % 
+Windows                  33 hrs 13 mins      ████████████████████████░   94.37 % 
+Linux                    1 hr 58 mins        █░░░░░░░░░░░░░░░░░░░░░░░░    5.63 % 
 ```
 
 
- Last Updated on 14/12/2026 21:31:29 UTC+8
+ Last Updated on 16/12/2026 03:12:15 UTC+8
 <!--END_SECTION:waka-->
 
 ## 🥰 **Using Language**
