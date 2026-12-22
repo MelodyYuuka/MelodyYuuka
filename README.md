@@ -36,23 +36,24 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    13 hrs 14 mins      ████████████░░░░░░░░░░░░░   49.38 % 
-Python                   5 hrs 35 mins       █████░░░░░░░░░░░░░░░░░░░░   20.87 % 
-YAML                     4 hrs 23 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.41 % 
-Markdown                 2 hrs 54 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
-JSON                     21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░    1.35 % 
+Other                    10 hrs 4 mins       ████████████░░░░░░░░░░░░░   46.74 % 
+Python                   6 hrs 9 mins        ███████░░░░░░░░░░░░░░░░░░   28.56 % 
+Markdown                 2 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.75 % 
+Text                     55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░    4.26 % 
+TOML                     37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░    2.89 % 
 
 🔥 Editors: 
-Codex Vscode             23 hrs 23 mins      ██████████████████████░░░   87.24 % 
-VS Code                  3 hrs 25 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.76 % 
+Codex Vscode             10 hrs 30 mins      ████████████░░░░░░░░░░░░░   48.88 % 
+VS Code                  9 hrs 30 mins       ███████████░░░░░░░░░░░░░░   44.23 % 
+Claude Code              1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░    6.89 % 
 
 💻 Operating System: 
-Windows                  25 hrs 40 mins      ████████████████████████░   95.79 % 
-Linux                    1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░    4.21 % 
+Windows                  19 hrs 46 mins      ███████████████████████░░   91.91 % 
+Linux                    1 hr 44 mins        ██░░░░░░░░░░░░░░░░░░░░░░░    8.09 % 
 ```
 
 
- Last Updated on 21/12/2026 12:58:55 UTC+8
+ Last Updated on 22/12/2026 14:16:41 UTC+8
 <!--END_SECTION:waka-->
 
 ## 🥰 **Using Language**
