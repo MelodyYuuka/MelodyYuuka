@@ -36,25 +36,25 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   24 hrs 23 mins      ███████████░░░░░░░░░░░░░░   44.52 % 
-Other                    13 hrs 46 mins      ██████░░░░░░░░░░░░░░░░░░░   25.15 % 
-Markdown                 10 hrs 8 mins       █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
-Rust                     1 hr 21 mins        █░░░░░░░░░░░░░░░░░░░░░░░░    2.49 % 
-YAML                     1 hr 11 mins        █░░░░░░░░░░░░░░░░░░░░░░░░    2.18 % 
+Python                   35 hrs 18 mins      █████████████░░░░░░░░░░░░   50.10 % 
+Markdown                 14 hrs 14 mins      █████░░░░░░░░░░░░░░░░░░░░   20.20 % 
+Other                    12 hrs 27 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.67 % 
+Rust                     1 hr 26 mins        █░░░░░░░░░░░░░░░░░░░░░░░░    2.04 % 
+YAML                     1 hr 25 mins        █░░░░░░░░░░░░░░░░░░░░░░░░    2.01 % 
 
 🔥 Editors: 
-VS Code                  47 hrs 43 mins      ██████████████████████░░░   87.08 % 
-Codex Vscode             4 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░    8.64 % 
-Claude Code              2 hrs 19 mins       █░░░░░░░░░░░░░░░░░░░░░░░░    4.25 % 
-IntelliJ IDEA            0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.02 % 
+VS Code                  43 hrs 27 mins      ███████████████░░░░░░░░░░   61.65 % 
+Codex Vscode             24 hrs 40 mins      █████████░░░░░░░░░░░░░░░░   35.02 % 
+Claude Code              2 hrs 19 mins       █░░░░░░░░░░░░░░░░░░░░░░░░    3.31 % 
+IntelliJ IDEA            0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.01 % 
 
 💻 Operating System: 
-Windows                  50 hrs 19 mins      ███████████████████████░░   91.82 % 
-Linux                    4 hrs 28 mins       ██░░░░░░░░░░░░░░░░░░░░░░░    8.18 % 
+Windows                  65 hrs 40 mins      ███████████████████████░░   93.19 % 
+Linux                    4 hrs 48 mins       ██░░░░░░░░░░░░░░░░░░░░░░░    6.81 % 
 ```
 
 
- Last Updated on 26/12/2026 13:27:10 UTC+8
+ Last Updated on 27/12/2026 13:14:45 UTC+8
 <!--END_SECTION:waka-->
 
 ## 🥰 **Using Language**
