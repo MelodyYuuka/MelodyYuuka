@@ -36,24 +36,24 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   35 hrs              █████████████░░░░░░░░░░░░   50.24 % 
-Markdown                 16 hrs 35 mins      ██████░░░░░░░░░░░░░░░░░░░   23.81 % 
-Other                    9 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
-Rust                     1 hr 48 mins        █░░░░░░░░░░░░░░░░░░░░░░░░    2.60 % 
-Java                     1 hr 22 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░    1.96 % 
+Python                   36 hrs 56 mins      ████████████░░░░░░░░░░░░░   49.69 % 
+Markdown                 18 hrs 48 mins      ██████░░░░░░░░░░░░░░░░░░░   25.28 % 
+Other                    9 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.28 % 
+Rust                     1 hr 45 mins        █░░░░░░░░░░░░░░░░░░░░░░░░    2.37 % 
+Java                     1 hr 22 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░    1.84 % 
 
 🔥 Editors: 
-VS Code                  35 hrs 9 mins       █████████████░░░░░░░░░░░░   50.46 % 
-Codex Vscode             34 hrs 30 mins      ████████████░░░░░░░░░░░░░   49.53 % 
+VS Code                  37 hrs 58 mins      █████████████░░░░░░░░░░░░   51.06 % 
+Codex Vscode             36 hrs 22 mins      ████████████░░░░░░░░░░░░░   48.93 % 
 IntelliJ IDEA            0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.01 % 
 
 💻 Operating System: 
-Windows                  66 hrs 28 mins      ████████████████████████░   95.39 % 
-Linux                    3 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░    4.61 % 
+Windows                  71 hrs 55 mins      ████████████████████████░   96.74 % 
+Linux                    2 hrs 25 mins       █░░░░░░░░░░░░░░░░░░░░░░░░    3.26 % 
 ```
 
 
- Last Updated on 29/12/2026 14:44:57 UTC+8
+ Last Updated on 30/12/2026 13:49:22 UTC+8
 <!--END_SECTION:waka-->
 
 ## 🥰 **Using Language**
